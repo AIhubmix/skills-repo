@@ -1,6 +1,6 @@
 {
   "specVersion": 2,
-  "generatedAt": "2026-12-15T20:13:25.055Z",
+  "generatedAt": "2026-12-16T20:11:10.084Z",
   "skills": [
     {
       "specVersion": 2,
@@ -338,7 +338,7 @@
         "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "path": ".claude/skills/ui-ux-pro-max",
         "ref": "main",
-        "syncedCommit": "425e9b04ff3f37abb03b75401cb1861e521681fa"
+        "syncedCommit": "9488abeb7a5cb1c24b645e9bb1bc7a6c5cc59ac1"
       },
       "repoPath": "skills/development/ui-ux-pro-max",
       "summary": "Searchable local UI/UX guidance: 80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines, 105 curated icons, 20 GSAP presets, 25 chart types, and 23 technology stacks.",
@@ -661,6 +661,10 @@
         },
         {
           "path": "scripts/tests/test_native_desktop_stack_freshness.py",
+          "kind": "file"
+        },
+        {
+          "path": "scripts/tests/test_portuguese_search_aliases.py",
           "kind": "file"
         },
         {
